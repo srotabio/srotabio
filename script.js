@@ -22,6 +22,18 @@ function showStatus(message, state) {
   status.textContent = message;
   status.dataset.state = state;
 }
+// Contact measures an initiated enquiry, not a confirmed appointment or enrolment.
+function trackContactAction(action) {
+  if (typeof window.fbq !== 'function') return;
+  try {
+    window.fbq('track', 'Contact', {contact_action: action});
+  } catch {
+    // Analytics must never interrupt navigation or form handling.
+  }
+}
+document.querySelectorAll('[data-contact-email]').forEach(link => {
+  link.addEventListener('click', () => trackContactAction('email_click'));
+});
 form?.addEventListener('submit', async event => {
   event.preventDefault();
   email.value = email.value.trim();
@@ -56,7 +68,9 @@ form?.addEventListener('submit', async event => {
 const calendarUrl = config.calendarUrl?.trim();
 if (calendarUrl) {
   document.querySelectorAll('[data-book-call]').forEach(block => {
-    block.querySelector('a').href = calendarUrl;
+    const link = block.querySelector('a');
+    link.href = calendarUrl;
+    link.addEventListener('click', () => trackContactAction('booking_click'));
     block.hidden = false;
   });
 }
@@ -99,6 +113,8 @@ contactForm?.addEventListener('submit', async event => {
   try {
     // Google Forms does not send CORS headers, so the response cannot be read.
     await fetch(target.action.trim(), {method:'POST', mode:'no-cors', body});
+    // The opaque response confirms dispatch, not acceptance by Google Forms.
+    trackContactAction('form_request_sent');
     contactForm.reset();
     showStatus('Thank you. Our team will be in touch soon.', 'success');
   } catch {
