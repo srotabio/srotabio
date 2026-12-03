@@ -76,9 +76,3 @@ restrictions in Events Manager. After deployment, use Test Events to verify one
 `Contact` per action, check for duplicate event rules in Tag Manager or Meta's
 Event Setup Tool, and retain separate reporting for actual bookings. These changes
 do not introduce a consent mechanism or alter the existing Pixel loading policy.
-
-Run the isolated contact-tracking checks without sending analytics or forms:
-
-```sh
-node --test tests/contact-tracking.test.cjs
-```
