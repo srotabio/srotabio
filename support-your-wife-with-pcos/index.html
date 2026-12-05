@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="../styles.css?v=20261113-1">
 <script defer src="../site-config.js?v=20261113-4">
 </script>
-<script defer src="../script.js?v=20261202-1">
+<script defer src="../script.js?v=20261205-1">
 </script>
 <link rel="stylesheet" href="../footer.css?v=20261113-6">
 <link rel="stylesheet" href="../blog.css">
@@ -67,6 +67,7 @@ fbq('init', '1576535515534264');
 fbq('track', 'PageView');
 </script>
 <!-- End Meta Pixel Code -->
+<link rel="stylesheet" href="../redesign.css?v=20261205-1">
 </head>
 <body class="blog-page">
 <!-- Meta Pixel noscript fallback -->
@@ -75,11 +76,20 @@ src="https://www.facebook.com/tr?id=1576535515534264&amp;ev=PageView&amp;noscrip
 alt="" /></noscript>
 <!-- End Meta Pixel noscript fallback -->
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header wrap"><a class="brand" href="../" aria-label="SrotaBio home"><img src="../assets/identity/srotabio-wordmark-light.png?v=20261113-2" width="728" height="146" alt="SrotaBio"></a>
-<button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">+</span>
-</button>
-<nav id="navigation" aria-label="Main navigation"><a href="../">Home</a><a href="../experts.html">Our Experts</a><a href="../blog.html" aria-current="location">Blog</a><a href="../clinicians.html">For Clinicians</a><a href="../contact.html">Contact</a>
-</nav>
+<header class="redesign-header">
+  <div class="design-wrap redesign-header__inner">
+    <a class="redesign-brand" href="../"><img src="../assets/redesign/wordmark.svg" width="179" height="33" alt="SrotaBio home"></a>
+    <button class="menu-toggle redesign-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open menu"><span aria-hidden="true">+</span></button>
+    <nav id="navigation" class="redesign-nav" aria-label="Main navigation">
+    <a href="../">Home</a>
+    <a href="../program.html">Our Program</a>
+    <a href="../experts.html">Our Experts</a>
+    <a href="../blog.html" aria-current="location">Blogs &amp; Social</a>
+    <a href="../clinicians.html">For Clinicians</a>
+    <a href="../contact.html">Contact us</a>
+      <div class="redesign-nav__booking"><div data-book-call hidden><a class="design-button design-button--cream" href="#" target="_blank" rel="noopener">Book a call</a></div></div>
+    </nav>
+  </div>
 </header>
 <main id="main">
 <article class="post wrap">
@@ -123,16 +133,23 @@ alt="" /></noscript>
 </div>
 </article>
 </main>
-<footer class="site-footer">
-<div class="wrap">
-<div class="footer-top"><a class="brand" href="../"><img src="../assets/identity/srotabio-wordmark-dark.png?v=20261113-2" width="728" height="146" alt="SrotaBio"></a>
-<p>Care that meets you where you are.</p>
-</div>
-<div class="footer-bottom"><span>© <span id="year">2026</span> SrotaBio <span class="footer-legal">by SROTAFLOW BIO PRIVATE LIMITED</span></span>
-<div><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a><a href="https://www.linkedin.com/company/srotabio/">LinkedIn ↗</a>
-</div>
-</div>
-</div>
+<footer class="site-footer redesign-footer">
+  <div class="design-wrap redesign-footer__inner">
+    <div class="redesign-footer__brand">
+      <a href="../"><img class="redesign-footer__logo" src="../assets/redesign/wordmark.svg" width="179" height="33" alt="SrotaBio home"></a>
+      <div class="redesign-footer__social">
+        <span class="redesign-footer__icon redesign-footer__icon--instagram" aria-hidden="true"></span>
+        <a href="https://www.linkedin.com/company/srotabio/" aria-label="SrotaBio on LinkedIn"><span class="redesign-footer__icon redesign-footer__icon--linkedin" aria-hidden="true"></span></a>
+      </div>
+    </div>
+    <div class="redesign-footer__details">
+      <p><strong>SrotaFlow Bio Pvt Ltd</strong></p>
+      <p><a data-contact-email href="mailto:contact@srotabio.com">contact@srotabio.com</a></p>
+      <p><strong>Registered address:</strong> Vindhya C4, IIIT-H Campus, Survey No. 25, Gachibowli, Serilingampally, Rangareddy, Telangana 500032, India.</p>
+      <div class="redesign-footer__links"><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></div>
+    </div>
+    <p class="redesign-footer__copyright">© <span id="year">2026</span> <span class="footer-legal">SROTAFLOW BIO PRIVATE LIMITED</span>. All Rights Reserved.</p>
+  </div>
 </footer>
 </body>
 </html>

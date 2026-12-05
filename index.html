@@ -13,7 +13,7 @@
       name="description"
       content="SrotaBio is a clinician-led online care that connects medical guidance, practical lifestyle support and follow-through for women with PMOS."
     />
-    <meta name="theme-color" content="#EDE9D0" />
+    <meta name="theme-color" content="#FFFFFF" />
     <meta property="og:title" content="SrotaBio" />
     <meta
       property="og:description"
@@ -26,10 +26,10 @@
     <meta property="og:site_name" content="SrotaBio" />
     <link rel="icon" href="./assets/identity/favicon.png?v=20261113-2" type="image/png" sizes="32x32" />
     <link rel="apple-touch-icon" href="./assets/identity/apple-touch-icon.png?v=20261113-2" />
-    <link rel="stylesheet" href="./home.css?v=20261130-1" />
+
     <script defer src="./site-config.js?v=20261113-4"></script>
-    <script defer src="./script.js?v=20261202-1"></script>
-  <link rel="stylesheet" href="footer.css?v=20261113-6">
+    <script defer src="./script.js?v=20261205-1"></script>
+
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -44,8 +44,10 @@ fbq('init', '1576535515534264');
 fbq('track', 'PageView');
 </script>
 <!-- End Meta Pixel Code -->
+<link rel="stylesheet" href="redesign.css?v=20261205-1">
+<script defer src="redesign.js?v=20261205-1"></script>
 </head>
-  <body>
+  <body class="design-page">
 <!-- Meta Pixel noscript fallback -->
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1576535515534264&amp;ev=PageView&amp;noscript=1"
@@ -53,156 +55,126 @@ alt="" /></noscript>
 <!-- End Meta Pixel noscript fallback -->
     <a class="skip-link" href="#main-content">Skip to content</a>
 
-    <header class="site-header" aria-label="Primary navigation">
-      <a class="brand" href="./" aria-label="SrotaBio home" aria-current="page">
-        <img
-          class="brand__wordmark"
-          src="./assets/identity/srotabio-wordmark-light.png?v=20261113-2"
-          alt="SrotaBio"
-          width="728"
-          height="146"
-        />
-      </a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">+</span></button>
-      <nav class="site-nav" id="navigation" aria-label="Page navigation">
-        <a class="site-nav__link" href="./" aria-current="page">Home</a>
-        <a class="site-nav__link" href="./experts.html">Our Experts</a>
-        <a class="site-nav__link" href="./blog.html">Blog</a>
-        <a class="site-nav__link" href="./clinicians.html">For Clinicians</a>
-        <a class="site-nav__link" href="./contact.html">Contact</a>
-      </nav>
-    </header>
+    <header class="redesign-header">
+  <div class="design-wrap redesign-header__inner">
+    <a class="redesign-brand" href="./"><img src="assets/redesign/wordmark.svg" width="179" height="33" alt="SrotaBio home"></a>
+    <button class="menu-toggle redesign-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open menu"><span aria-hidden="true">+</span></button>
+    <nav id="navigation" class="redesign-nav" aria-label="Main navigation">
+    <a href="./" aria-current="page">Home</a>
+    <a href="program.html">Our Program</a>
+    <a href="experts.html">Our Experts</a>
+    <a href="blog.html">Blogs &amp; Social</a>
+    <a href="clinicians.html">For Clinicians</a>
+    <a href="contact.html">Contact us</a>
+      <div class="redesign-nav__booking"><div data-book-call hidden><a class="design-button design-button--cream" href="#" target="_blank" rel="noopener">Book a call</a></div></div>
+    </nav>
+  </div>
+</header>
 
-    <main id="main-content">
-      <section class="hero" id="top">
-        <div class="hero__copy">
-          <!--<p class="eyebrow">Clinician-led care.</p>-->
-          <h1>PMOS Care that meets you where you are</h1>
-          <p class="hero__summary">
-            A <b>doctor-led</b> online program to help you manage your
-            <b>Polyendocrine Metabolic Ovarian Syndrome (PMOS)</b>, formerly PCOS— with medical 
-             care, exercise and nutrition coaching and lifestyle support, all in
-            one connected experience.
-          </p>
-          <div class="hero__actions">
-            <span data-book-call hidden>
-              <a class="button" href="#" target="_blank" rel="noopener">Book a free introductory call <span aria-hidden="true">↗</span></a>
-            </span>
-            <a class="button button--quiet" href="#how-we-deliver-care">How we deliver care</a>
-          </div>
-          <p class="hero__call-note">30 minutes with SrotaBio founder Abhirath Batra to discuss your experience and explore our programme.</p>
+    <main id="main-content" class="design-main home-redesign">
+  <section class="design-wrap home-intro" id="top" aria-labelledby="home-heading">
+    <div class="home-intro__copy">
+      <!--<p class="eyebrow">Clinician-led care.</p>-->
+      <h1 id="home-heading">PMOS Care <span>that meets you where you are</span></h1>
+      <p>A doctor-led online program to manage PMOS (formerly PCOS). Medical care, nutrition and exercise coaching, and lifestyle support, all in one connected experience.</p>
+      <div class="design-actions">
+        <div data-book-call hidden><a class="design-button" href="#" target="_blank" rel="noopener">Book a free introductory call</a></div>
+        <a class="design-button design-button--outline" href="program.html">How we deliver care</a>
+      </div>
+      <p class="home-intro__note">30 minutes with SrotaBio founder Abhirath Batra to discuss your experience and explore our programme.</p>
+    </div>
+    <div class="home-arch" aria-hidden="true">
+      <img class="home-arch__pattern" src="assets/redesign/home-arch-pattern.webp" width="1024" height="683" alt="">
+      <div class="home-arch__teal"><img src="assets/redesign/home-arch-teal.webp" width="1376" height="768" alt=""></div>
+      <img class="home-arch__gold" src="assets/redesign/home-arch-gold.webp" width="465" height="464" alt="">
+    </div>
+  </section>
+
+  <div class="design-wrap home-story">
+    <img class="home-story__thread" src="assets/redesign/home-thread.svg" alt="" aria-hidden="true">
+    <section class="home-voices" aria-labelledby="voices-title">
+      <h2 class="sr-only" id="voices-title">What women with PMOS tell us</h2>
+      <blockquote class="home-quote home-quote--diagnosis">“Diagnosed with PMOS at 19. Still figuring it out at 32.”</blockquote>
+      <blockquote class="home-quote home-quote--diets">Keto? Low-carb? Fasting? What’s right for my insulin resistance?</blockquote>
+      <blockquote class="home-quote home-quote--doctors">“I went to 6 doctors &amp; got 6 different answers.”</blockquote>
+      <blockquote class="home-quote home-quote--weight">“Just lose weight.” That’s the whole plan?</blockquote>
+      <div class="home-voices__scene">
+        <img src="assets/redesign/home-seated-pair.webp" width="960" height="1101" alt="" loading="lazy">
+        <blockquote>“I feel like it’s my fault that things aren’t getting better”</blockquote>
+      </div>
+    </section>
+
+    <section class="home-reassurance" aria-label="Understanding PMOS">
+      <div class="home-reassurance__figure">
+        <div class="home-reassurance__art"><img src="assets/redesign/home-floral-woman.webp" width="896" height="1195" alt="" loading="lazy"></div>
+        <p>No it’s not your fault!</p>
+      </div>
+      <div class="home-reassurance__copy">
+        <h2>Your body is dealing with something complex,</h2>
+        <p><strong>&amp; you deserve to be heard.</strong></p>
+        <p>PMOS stands for polyendocrine metabolic ovarian syndrome. The name brings together its hormonal, metabolic and ovarian features. Every woman experiences it differently.</p>
+      </div>
+      <div class="home-acronym" aria-label="What PMOS stands for">
+        <details><summary><span aria-hidden="true">P</span>Polyendocrine</summary><p>PMOS can involve multiple hormones, including androgens like testosterone, insulin, and luteinizing hormone (LH).</p></details>
+        <details><summary><span aria-hidden="true">M</span>Metabolic</summary><p>PMOS can affect how the body responds to insulin and manages blood sugar.</p></details>
+        <details><summary><span aria-hidden="true">O</span>Ovarian</summary><p>PMOS can make ovulation irregular. In some people, the ovaries can have a polycystic appearance on ultrasound.</p></details>
+        <details><summary><span aria-hidden="true">S</span>Syndrome</summary><p>PMOS is a group of signs and symptoms that can vary from person to person.</p></details>
+      </div>
+    </section>
+
+    <section class="home-care" id="how-we-deliver-care" aria-labelledby="approach-title">
+      <img class="home-care__mark" src="assets/redesign/home-care-mark.svg" width="95" height="96" alt="">
+      <!-- <p class="approach__question">So, what are we going to do about it?</p>-->
+      <h2 id="approach-title">We have built the PMOS care<br> we wish existed.</h2>
+      <div class="home-care__features">
+        <article><img src="assets/redesign/home-coordinated-care.svg" width="72" height="72" alt="" loading="lazy"><h3>Bringing all aspects of PMOS care under one roof</h3><p>Medical, nutrition and exercise.</p></article>
+        <article><div class="home-manager-icon" aria-hidden="true"><img src="assets/redesign/home-manager-hand.svg" width="49" height="16" alt=""></div><h3>You have your own care manager</h3><p>Who makes sure continuity in your care.</p></article>
+        <article><img src="assets/redesign/home-accountability.svg" width="72" height="72" alt="" loading="lazy"><h3>Help you build long-term accountability</h3><p>With regular check-ins to build sustainable change. No quick fixes.</p></article>
+      </div>
+    </section>
+  </div>
+
+  <section class="design-wrap home-team" aria-labelledby="care-team-title">
+    <h2 id="care-team-title">With the care team consisting of...</h2>
+    <div class="home-team__grid">
+      <article><div class="role-portrait role-portrait--doctor" aria-hidden="true"></div><h3>Gynaecologist</h3><p>Your PMOS doctor</p></article>
+      <article><div class="role-portrait role-portrait--coach" aria-hidden="true"></div><h3>Health coach</h3><p>Nutrition and exercise</p></article>
+      <article><div class="role-portrait role-portrait--manager" aria-hidden="true"></div><h3>Care manager</h3><p>With you throughout</p></article>
+      <article><div class="role-portrait role-portrait--other" aria-hidden="true"></div><h3>Any other expert</h3><p>That you might need</p></article>
+    </div>
+  </section>
+
+  <section class="design-wrap">
+    <div class="design-cta design-cta--home">
+      <img class="design-cta__figure" src="assets/redesign/home-three-women.webp" width="1344" height="798" alt="" loading="lazy">
+      <div class="design-cta__copy">
+        <h2>Sound like we can help you somewhere?</h2>
+        <div class="design-actions">
+          <a class="design-button design-button--reverse" href="contact.html">Get in Touch!</a>
+          <div data-book-call hidden><a class="design-button design-button--cream" href="#" target="_blank" rel="noopener">Book a call</a></div>
         </div>
-      </section>
+      </div>
+    </div>
+  </section>
+</main>
 
-      <section class="voices" aria-labelledby="voices-title">
-        <p class="eyebrow">Does this sound like you?</p>
-        <h2 class="sr-only" id="voices-title">What women with PMOS tell us</h2>
-        <ul class="voices__list">
-          <li class="voice">I went to 6 doctors and got 6 different answers.</li>
-          <li class="voice">“Just lose weight.” That’s the whole plan?</li>
-          <li class="voice">Diagnosed with PMOS at 19. Still figuring it out at 32.</li>
-          <li class="voice">Keto? Low-carb? Fasting? What’s right for my insulin resistance?</li>
-        </ul>
-      </section>
-
-      <section class="approach" aria-labelledby="approach-title">
-       <!-- <p class="approach__question">So, what are we going to do about it?</p>-->
-        <h2 id="approach-title">We have built the PMOS care <span>we wish existed.</span></h2>
-        <ol class="approach__list">
-          <li>
-            <strong>Bringing all aspects of PMOS care under one roof</strong>
-            medical, nutrition and exercise.
-          </li>
-          <li>
-            <strong>You have your own care manager</strong>
-            who makes sure continuity in your care.
-          </li>
-          <li>
-            <strong>Help you build long-term accountability</strong>
-            with regular check-ins to build sustainable change. No quick fixes.
-          </li>
-        </ol>
-      </section>
-
-      <section class="audience" aria-labelledby="audience-title">
-        <h2 id="audience-title">Who we are for</h2>
-        <ul class="card-grid card-grid--three">
-          <li class="info-card">
-            <svg class="info-card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v6a4 4 0 0 0 8 0V3M10 13v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/></svg>
-            <p>You’ve been diagnosed with PMOS</p>
-          </li>
-          <li class="info-card">
-            <svg class="info-card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4z"/><path d="M10 8.5a2 2 0 1 1 2.5 1.9c-.4.2-.5.5-.5.9v.4M12 13.5h.01"/></svg>
-            <p>You’ve felt rushed or unheard at appointments, with one-size-fits-all advice</p>
-          </li>
-          <li class="info-card">
-            <svg class="info-card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.4-5.7M20 4v5h-5"/></svg>
-            <p>You’ve tried many different treatments, but nothing has lasted</p>
-          </li>
-        </ul>
-      </section>
-
-      <section class="care-team" aria-labelledby="care-team-title">
-        <h2 id="care-team-title">Your care team will consist of</h2>
-        <ul class="card-grid card-grid--four">
-          <li class="team-card">
-            <svg class="info-card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v6a4 4 0 0 0 8 0V3M10 13v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/></svg>
-            <h3>Gynaecologist</h3>
-            <p>Your PMOS doctor</p>
-          </li>
-          <li class="team-card">
-            <svg class="info-card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15M5 19l7-7"/></svg>
-            <h3>Health coach</h3>
-            <p>Nutrition and exercise</p>
-          </li>
-          <li class="team-card">
-            <svg class="info-card__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
-            <h3>Care manager</h3>
-            <p>With you throughout</p>
-          </li>
-          <li class="team-card">
-            <svg class="info-card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg>
-            <h3>Any other expert</h3>
-            <p>that you might need</p>
-          </li>
-        </ul>
-        <br>
-        <div class="hero__actions">
-            <a class="button" href="./experts.html#expert-panel">Meet our Expert Panel</a>
-          </div>
-      </section>
-
-      <section class="delivery" id="how-we-deliver-care" aria-labelledby="delivery-title">
-        <h2 id="delivery-title">How we deliver care</h2>
-        <ol class="timeline">
-          <li>Your Doctor Consultaiton</li>
-          <li>Our partner lab collects samples at your home</li>
-          <li>Your doctor and health coach create your care plan</li>
-          <li>If you need medicines, we home deliver them to you</li>
-          <li>We help you build the habits and track your progress</li>
-        </ol>
-        <p class="delivery__note">
-          <strong>Want to know if we can help?</strong>
-        </p>
-        <div class="delivery__actions">
-          <a class="button" data-contact-email href="mailto:contact@srotabio.com">Get in touch</a>
-          <span data-book-call hidden>
-          <a class="button" href="#" target="_blank" rel="noopener">Book a free introductory call <span aria-hidden="true">↗</span></a>
-          </span>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-<div class="wrap">
-<div class="footer-top"><a class="brand" href="./"><img src="assets/identity/srotabio-wordmark-dark.png?v=20261113-2" width="728" height="146" alt="SrotaBio"></a>
-<p>Care that meets you where you are.</p>
-</div>
-<div class="footer-bottom"><span>© <span id="year">2026</span> SrotaBio <span class="footer-legal">by SROTAFLOW BIO PRIVATE LIMITED</span></span>
-<div><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="https://www.linkedin.com/company/srotabio/">LinkedIn ↗</a>
-</div>
-</div>
-</div>
+    <footer class="site-footer redesign-footer">
+  <div class="design-wrap redesign-footer__inner">
+    <div class="redesign-footer__brand">
+      <a href="./"><img class="redesign-footer__logo" src="assets/redesign/wordmark.svg" width="179" height="33" alt="SrotaBio home"></a>
+      <div class="redesign-footer__social">
+        <span class="redesign-footer__icon redesign-footer__icon--instagram" aria-hidden="true"></span>
+        <a href="https://www.linkedin.com/company/srotabio/" aria-label="SrotaBio on LinkedIn"><span class="redesign-footer__icon redesign-footer__icon--linkedin" aria-hidden="true"></span></a>
+      </div>
+    </div>
+    <div class="redesign-footer__details">
+      <p><strong>SrotaFlow Bio Pvt Ltd</strong></p>
+      <p><a data-contact-email href="mailto:contact@srotabio.com">contact@srotabio.com</a></p>
+      <p><strong>Registered address:</strong> Vindhya C4, IIIT-H Campus, Survey No. 25, Gachibowli, Serilingampally, Rangareddy, Telangana 500032, India.</p>
+      <div class="redesign-footer__links"><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></div>
+    </div>
+    <p class="redesign-footer__copyright">© <span id="year">2026</span> <span class="footer-legal">SROTAFLOW BIO PRIVATE LIMITED</span>. All Rights Reserved.</p>
+  </div>
 </footer>
   </body>
 </html>

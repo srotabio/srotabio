@@ -11,19 +11,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"><title>Contact · SrotaBio</title>
 <link rel="canonical" href="https://srotabio.com/contact.html">
 <meta name="description" content="Want to know more about SrotaBio? Leave your name and a phone number or email and we’ll get in touch, or book a free introductory call.">
-<meta name="theme-color" content="#EDE9D0">
+<meta name="theme-color" content="#FFFFFF">
 <meta property="og:title" content="Contact · SrotaBio">
 <meta property="og:description" content="Want to know more about SrotaBio? Leave your name and a phone number or email and we’ll get in touch, or book a free introductory call.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SrotaBio">
 <link rel="icon" href="assets/identity/favicon.png?v=20261113-2" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/identity/apple-touch-icon.png?v=20261113-2">
-<link rel="stylesheet" href="styles.css?v=20261113-7">
+
 <script defer src="site-config.js?v=20261113-4">
 </script>
-<script defer src="script.js?v=20261202-1">
+<script defer src="script.js?v=20261205-1">
 </script>
-<link rel="stylesheet" href="footer.css?v=20261113-6">
+
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -38,75 +38,91 @@ fbq('init', '1576535515534264');
 fbq('track', 'PageView');
 </script>
 <!-- End Meta Pixel Code -->
+<link rel="stylesheet" href="redesign.css?v=20261205-1">
 </head>
-<body>
+<body class="design-page">
 <!-- Meta Pixel noscript fallback -->
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1576535515534264&amp;ev=PageView&amp;noscript=1"
 alt="" /></noscript>
 <!-- End Meta Pixel noscript fallback -->
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header wrap"><a class="brand" href="./" aria-label="SrotaBio home"><img src="assets/identity/srotabio-wordmark-light.png?v=20261113-2" width="728" height="146" alt="SrotaBio"></a>
-<button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">+</span>
-</button>
-<nav id="navigation" aria-label="Main navigation"><a href="./">Home</a><a href="experts.html">Our Experts</a><a href="blog.html">Blog</a><a href="clinicians.html">For Clinicians</a><a href="contact.html" aria-current="page">Contact</a>
-</nav>
+<header class="redesign-header">
+  <div class="design-wrap redesign-header__inner">
+    <a class="redesign-brand" href="./"><img src="assets/redesign/wordmark.svg" width="179" height="33" alt="SrotaBio home"></a>
+    <button class="menu-toggle redesign-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open menu"><span aria-hidden="true">+</span></button>
+    <nav id="navigation" class="redesign-nav" aria-label="Main navigation">
+    <a href="./">Home</a>
+    <a href="program.html">Our Program</a>
+    <a href="experts.html">Our Experts</a>
+    <a href="blog.html">Blogs &amp; Social</a>
+    <a href="clinicians.html">For Clinicians</a>
+    <a href="contact.html" aria-current="page">Contact us</a>
+      <div class="redesign-nav__booking"><div data-book-call hidden><a class="design-button design-button--cream" href="#" target="_blank" rel="noopener">Book a call</a></div></div>
+    </nav>
+  </div>
 </header>
-<main id="main">
-<section class="page-intro wrap">
-<h1>Want to know more?</h1>
-<p class="lead">Leave your name and a phone number or email, and our team will get in touch with you.</p>
-</section>
+<main id="main" class="design-main contact-redesign">
+  <div class="design-wrap">
+    <section class="design-intro" aria-labelledby="contact-heading">
+      <h1 id="contact-heading">Connect with us to know more</h1>
+      <p class="design-lead">Leave your name and a phone number or email, and our team will get back to you</p>
+    </section>
 
-<section class="signup contact-form-panel wrap" id="contact">
-<div>
-<form id="contact-form" novalidate>
-<label for="contact-name">Your name</label>
-<input id="contact-name" name="name" type="text" autocomplete="name" required maxlength="120">
-<label for="contact-phone">Phone number</label>
-<input id="contact-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+91 98765 43210" maxlength="20">
-<label for="contact-email">Email address</label>
-<input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254">
-<p class="form-note" id="contact-note">Share at least a phone number or an email. <a href="privacy.html">About your information</a>.</p>
-<div class="honeypot" aria-hidden="true">
-<label for="company">Leave this field empty</label>
-<input id="company" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
-</div>
-<button class="button button-light" type="submit">Get in touch <span aria-hidden="true">→</span>
-</button>
-<p class="form-status" id="form-status" role="status" aria-live="polite">
-</p>
-</form>
-</div>
-<div class="contact-form-panel__call" id="book-call" data-book-call hidden>
-<p class="eyebrow">Prefer to talk?</p>
-<h2>Book a free introductory call</h2>
-<p>Hi, I’m Abhirath, founder of SrotaBio. I’d like to understand your experience with PMOS(PCOS/PCOD), what’s been frustrating, and how we can help</p>
-<p>This is a free, 30-minute introductory conversation. There’s no obligation to enroll.</p>
-<a class="button button-light" href="#" target="_blank" rel="noopener">Book a free introductory call <span aria-hidden="true">↗</span>
-</a>
-</div>
-</section>
-<section class="company-details wrap" aria-labelledby="company-details-title">
-<hr>
-<div class="company-details__copy">
-<h2 id="company-details-title">Company details</h2>
-<p><strong>SrotaFlow Bio Pvt Ltd</strong></p>
-<p>Registered address: Vindhya C4, IIIT-H Campus, Survey No. 25, Gachibowli, Serilingampally, Rangareddy, Telangana 500032, India.</p>
-<p><a data-contact-email href="mailto:contact@srotabio.com">contact@srotabio.com</a></p>
-</div>
-</section>
+    <div class="design-form-card contact-redesign__card" id="contact">
+      <section aria-labelledby="contact-form-title">
+        <h2 id="contact-form-title">Get in Touch</h2>
+        <form id="contact-form" novalidate>
+          <div class="design-field">
+            <label for="contact-name">Your name</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" required maxlength="120">
+          </div>
+          <div class="design-field-row">
+            <div class="design-field">
+              <label for="contact-phone">Phone number</label>
+              <input id="contact-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" aria-describedby="contact-note">
+            </div>
+            <div class="design-field">
+              <label for="contact-email">Email address</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" aria-describedby="contact-note">
+            </div>
+          </div>
+          <p class="design-form-note" id="contact-note">Share at least a phone number or an email. <a href="privacy.html">About your information</a>.</p>
+          <div class="honeypot" aria-hidden="true">
+            <label for="company">Leave this field empty</label>
+            <input id="company" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <button class="design-button" type="submit">Let’s connect</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          <noscript><p>Email <a href="mailto:contact@srotabio.com">contact@srotabio.com</a> to get in touch.</p></noscript>
+        </form>
+      </section>
+      <section id="book-call" class="contact-redesign__booking" aria-labelledby="contact-booking-title" data-book-call hidden>
+        <h2 id="contact-booking-title">Prefer to talk?</h2>
+        <p>Schedule a call with us</p>
+        <a class="design-button" href="#" target="_blank" rel="noopener">Book a call</a>
+        <p class="design-form-note">This is a free, 30-minute introductory conversation. There’s no obligation to enroll.</p>
+      </section>
+    </div>
+  </div>
 </main>
-<footer class="site-footer">
-<div class="wrap">
-<div class="footer-top"><a class="brand" href="./"><img src="assets/identity/srotabio-wordmark-dark.png?v=20261113-2" width="728" height="146" alt="SrotaBio"></a>
-<p>Care that meets you where you are.</p>
-</div>
-<div class="footer-bottom"><span>© <span id="year">2026</span> SrotaBio <span class="footer-legal">by SROTAFLOW BIO PRIVATE LIMITED</span></span>
-<div><a href="contact.html" aria-current="page">Contact</a><a href="privacy.html">Privacy</a><a href="https://www.linkedin.com/company/srotabio/">LinkedIn ↗</a>
-</div>
-</div>
-</div>
+<footer class="site-footer redesign-footer">
+  <div class="design-wrap redesign-footer__inner">
+    <div class="redesign-footer__brand">
+      <a href="./"><img class="redesign-footer__logo" src="assets/redesign/wordmark.svg" width="179" height="33" alt="SrotaBio home"></a>
+      <div class="redesign-footer__social">
+        <span class="redesign-footer__icon redesign-footer__icon--instagram" aria-hidden="true"></span>
+        <a href="https://www.linkedin.com/company/srotabio/" aria-label="SrotaBio on LinkedIn"><span class="redesign-footer__icon redesign-footer__icon--linkedin" aria-hidden="true"></span></a>
+      </div>
+    </div>
+    <div class="redesign-footer__details">
+      <p><strong>SrotaFlow Bio Pvt Ltd</strong></p>
+      <p><a data-contact-email href="mailto:contact@srotabio.com">contact@srotabio.com</a></p>
+      <p><strong>Registered address:</strong> Vindhya C4, IIIT-H Campus, Survey No. 25, Gachibowli, Serilingampally, Rangareddy, Telangana 500032, India.</p>
+      <div class="redesign-footer__links"><a href="contact.html" aria-current="page">Contact</a><a href="privacy.html">Privacy</a></div>
+    </div>
+    <p class="redesign-footer__copyright">© <span id="year">2026</span> <span class="footer-legal">SROTAFLOW BIO PRIVATE LIMITED</span>. All Rights Reserved.</p>
+  </div>
 </footer>
 </body>
 </html>
