@@ -6,12 +6,23 @@ const menu = document.querySelector('.menu-toggle');
 const nav = document.querySelector('#navigation');
 const year = document.querySelector('#year');
 if (year) year.textContent = new Date().getFullYear();
-menu?.addEventListener('click', () => {
-  const open = menu.getAttribute('aria-expanded') !== 'true';
+function setMenuOpen(open) {
   menu.setAttribute('aria-expanded', String(open));
   nav.classList.toggle('is-open', open);
   menu.querySelector('span').textContent = open ? '−' : '+';
-});
+  if (menu.hasAttribute('aria-label')) {
+    menu.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    document.querySelectorAll('.skip-link, main, .redesign-footer').forEach(element => {
+      element.inert = open;
+    });
+  }
+}
+menu?.addEventListener('click', () => setMenuOpen(menu.getAttribute('aria-expanded') !== 'true'));
+if (menu?.classList.contains('redesign-toggle')) {
+  matchMedia('(max-width: 880px)').addEventListener('change', event => {
+    if (!event.matches && menu.getAttribute('aria-expanded') === 'true') setMenuOpen(false);
+  });
+}
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && menu?.getAttribute('aria-expanded') === 'true') {
     menu.click();
