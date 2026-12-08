@@ -23,7 +23,7 @@
     <title>Online PMOS (PCOS) Care | SrotaBio</title>
     <link rel="canonical" href="https://srotabio.com/" />
 
-    <meta property="og:site_name" content="SrotaBio" />
+    <meta property="og:site_name" content="SrotaFlow Bio Private Limited" />
     <link rel="icon" href="./assets/identity/favicon.png?v=20261113-2" type="image/png" sizes="32x32" />
     <link rel="apple-touch-icon" href="./assets/identity/apple-touch-icon.png?v=20261113-2" />
     <link rel="stylesheet" href="./home.css?v=20261130-1" />
@@ -44,6 +44,23 @@ fbq('init', '1576535515534264');
 fbq('track', 'PageView');
 </script>
 <!-- End Meta Pixel Code -->
+<style>/* New nav labels fit the existing desktop header; use the existing mobile menu below this size. */
+.site-header nav a{white-space:nowrap}
+@media (min-width:901px) and (max-width:1050px){.site-header .site-nav,.site-header nav{gap:1rem}}
+@media (max-width:900px){.site-header{flex-wrap:wrap;gap:0;min-height:82px}.site-header .menu-toggle{display:flex;align-items:center;gap:1rem;padding:.5rem .8rem;border:1px solid rgba(51,46,45,.16);border-radius:4px;background:transparent;color:#332E2D;font-size:.85rem;font-weight:700;cursor:pointer}.site-header .site-nav,.site-header nav{display:none;flex-basis:100%;flex-direction:column;gap:0;align-items:stretch;padding:1rem 0 1.5rem}.site-header .site-nav.is-open,.site-header nav.is-open{display:flex}.site-header nav a{padding:.8rem 0;font-size:1rem}}
+.button.button--quiet,.button.button--quiet:hover{background:#EBC7B5;border-color:#EBC7B5;color:#852709}
+.program-page .program-top,.program-page .program-intro,.program-page .program-question{width:min(100% - 6rem,75rem);margin-inline:auto}
+.program-top{padding-top:clamp(3.75rem,6vw,6rem)}.program-top h1{max-width:none}
+.program-tabs{display:flex;gap:1rem;border-bottom:1px solid var(--color-border-strong);margin-bottom:2.5rem}
+.program-tab{font-family:var(--font-body);font-weight:750;color:var(--color-text);background:transparent;border:none;border-bottom:3px solid transparent;padding:1rem 1.3rem;cursor:pointer;text-align:center}
+.program-tab[aria-selected=true]{color:var(--color-primary);border-bottom-color:var(--color-primary)}
+.program-intro{max-width:75rem;font-size:var(--font-size-body-large);line-height:1.75;padding-bottom:3rem}
+.program-question{font-size:var(--font-size-heading)}
+.program-page .audience,.program-page .care-team,.program-page .delivery{margin-bottom:clamp(3.5rem,7vw,6rem)}
+.card-grid--two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.closing-cta h2{font-size:var(--font-size-heading)}
+@media(max-width:760px){.program-page .program-top,.program-page .program-intro,.program-page .program-question{width:calc(100% - 2.5rem)}.program-tab{flex:1;padding:.8rem .3rem;font-size:.9rem}.card-grid--two{grid-template-columns:1fr}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "SrotaBio", "legalName": "SrotaFlow Bio Private Limited", "url": "https://srotabio.com/"}</script>
 </head>
   <body>
 <!-- Meta Pixel noscript fallback -->
@@ -64,13 +81,7 @@ alt="" /></noscript>
         />
       </a>
       <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">+</span></button>
-      <nav class="site-nav" id="navigation" aria-label="Page navigation">
-        <a class="site-nav__link" href="./" aria-current="page">Home</a>
-        <a class="site-nav__link" href="./experts.html">Our Experts</a>
-        <a class="site-nav__link" href="./blog.html">Blog</a>
-        <a class="site-nav__link" href="./clinicians.html">For Clinicians</a>
-        <a class="site-nav__link" href="./contact.html">Contact</a>
-      </nav>
+      <nav class="site-nav" id="navigation" aria-label="Page navigation"><a class="site-nav__link" href="./" aria-current="page">Home</a><a class="site-nav__link" href="programs.html">Our Programs</a><a class="site-nav__link" href="experts.html">Our Experts</a><a class="site-nav__link" href="clinicians.html">For Clinicians</a><a class="site-nav__link" href="blog.html">Blogs</a><a class="site-nav__link" href="team.html">Our Team</a><a class="site-nav__link" href="contact.html">Contact Us</a></nav>
     </header>
 
     <main id="main-content">
@@ -86,9 +97,9 @@ alt="" /></noscript>
           </p>
           <div class="hero__actions">
             <span data-book-call hidden>
-              <a class="button" href="#" target="_blank" rel="noopener">Book a free introductory call <span aria-hidden="true">↗</span></a>
+              <a class="button" href="#" target="_blank" rel="noopener">Book a Free Introductory Call <span aria-hidden="true">↗</span></a>
             </span>
-            <a class="button button--quiet" href="#how-we-deliver-care">How we deliver care</a>
+            <a class="button button--quiet" href="programs.html#how-we-deliver-care">How we deliver care</a>
           </div>
           <p class="hero__call-note">30 minutes with SrotaBio founder Abhirath Batra to discuss your experience and explore our programme.</p>
         </div>
@@ -108,89 +119,10 @@ alt="" /></noscript>
       <section class="approach" aria-labelledby="approach-title">
        <!-- <p class="approach__question">So, what are we going to do about it?</p>-->
         <h2 id="approach-title">We have built the PMOS care <span>we wish existed.</span></h2>
-        <ol class="approach__list">
-          <li>
-            <strong>Bringing all aspects of PMOS care under one roof</strong>
-            medical, nutrition and exercise.
-          </li>
-          <li>
-            <strong>You have your own care manager</strong>
-            who makes sure continuity in your care.
-          </li>
-          <li>
-            <strong>Help you build long-term accountability</strong>
-            with regular check-ins to build sustainable change. No quick fixes.
-          </li>
-        </ol>
+        <div class="hero__actions"><a class="button button--quiet" href="programs.html">See Our Programs</a></div>
       </section>
 
-      <section class="audience" aria-labelledby="audience-title">
-        <h2 id="audience-title">Who we are for</h2>
-        <ul class="card-grid card-grid--three">
-          <li class="info-card">
-            <svg class="info-card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v6a4 4 0 0 0 8 0V3M10 13v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/></svg>
-            <p>You’ve been diagnosed with PMOS</p>
-          </li>
-          <li class="info-card">
-            <svg class="info-card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4z"/><path d="M10 8.5a2 2 0 1 1 2.5 1.9c-.4.2-.5.5-.5.9v.4M12 13.5h.01"/></svg>
-            <p>You’ve felt rushed or unheard at appointments, with one-size-fits-all advice</p>
-          </li>
-          <li class="info-card">
-            <svg class="info-card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.4-5.7M20 4v5h-5"/></svg>
-            <p>You’ve tried many different treatments, but nothing has lasted</p>
-          </li>
-        </ul>
-      </section>
-
-      <section class="care-team" aria-labelledby="care-team-title">
-        <h2 id="care-team-title">Your care team will consist of</h2>
-        <ul class="card-grid card-grid--four">
-          <li class="team-card">
-            <svg class="info-card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v6a4 4 0 0 0 8 0V3M10 13v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/></svg>
-            <h3>Gynaecologist</h3>
-            <p>Your PMOS doctor</p>
-          </li>
-          <li class="team-card">
-            <svg class="info-card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15M5 19l7-7"/></svg>
-            <h3>Health coach</h3>
-            <p>Nutrition and exercise</p>
-          </li>
-          <li class="team-card">
-            <svg class="info-card__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
-            <h3>Care manager</h3>
-            <p>With you throughout</p>
-          </li>
-          <li class="team-card">
-            <svg class="info-card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg>
-            <h3>Any other expert</h3>
-            <p>that you might need</p>
-          </li>
-        </ul>
-        <br>
-        <div class="hero__actions">
-            <a class="button" href="./experts.html#expert-panel">Meet our Expert Panel</a>
-          </div>
-      </section>
-
-      <section class="delivery" id="how-we-deliver-care" aria-labelledby="delivery-title">
-        <h2 id="delivery-title">How we deliver care</h2>
-        <ol class="timeline">
-          <li>Your Doctor Consultaiton</li>
-          <li>Our partner lab collects samples at your home</li>
-          <li>Your doctor and health coach create your care plan</li>
-          <li>If you need medicines, we home deliver them to you</li>
-          <li>We help you build the habits and track your progress</li>
-        </ol>
-        <p class="delivery__note">
-          <strong>Want to know if we can help?</strong>
-        </p>
-        <div class="delivery__actions">
-          <a class="button" data-contact-email href="mailto:contact@srotabio.com">Get in touch</a>
-          <span data-book-call hidden>
-          <a class="button" href="#" target="_blank" rel="noopener">Book a free introductory call <span aria-hidden="true">↗</span></a>
-          </span>
-        </div>
-      </section>
+      <section id="how-we-deliver-care" class="delivery closing-cta" aria-labelledby="closing-title"><h2 id="closing-title">Sound like we can help you?</h2><div class="delivery__actions"><span data-book-call hidden><a class="button" href="#" target="_blank" rel="noopener">Book a Free Introductory Call <span aria-hidden="true">↗</span></a></span><a class="button button--quiet" data-contact-email href="mailto:contact@srotabio.com">Drop an Email</a></div></section>
     </main>
 
     <footer class="site-footer">
@@ -198,7 +130,7 @@ alt="" /></noscript>
 <div class="footer-top"><a class="brand" href="./"><img src="assets/identity/srotabio-wordmark-dark.png?v=20261113-2" width="728" height="146" alt="SrotaBio"></a>
 <p>Care that meets you where you are.</p>
 </div>
-<div class="footer-bottom"><span>© <span id="year">2026</span> SrotaBio <span class="footer-legal">by SrotaFlow Bio Pvt Ltd.</span></span>
+<div class="footer-bottom"><span>© <span id="year">2026</span> SrotaBio <span class="footer-legal">by SrotaFlow Bio Private Limited.</span></span>
 <div><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="https://www.linkedin.com/company/srotabio/">LinkedIn ↗</a>
 </div>
 </div>
