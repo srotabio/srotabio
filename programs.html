@@ -50,10 +50,10 @@ fbq('track', 'PageView');
 @media (max-width:900px){.site-header{flex-wrap:wrap;gap:0;min-height:82px}.site-header .menu-toggle{display:flex;align-items:center;gap:1rem;padding:.5rem .8rem;border:1px solid rgba(51,46,45,.16);border-radius:4px;background:transparent;color:#332E2D;font-size:.85rem;font-weight:700;cursor:pointer}.site-header .site-nav,.site-header nav{display:none;flex-basis:100%;flex-direction:column;gap:0;align-items:stretch;padding:1rem 0 1.5rem}.site-header .site-nav.is-open,.site-header nav.is-open{display:flex}.site-header nav a{padding:.8rem 0;font-size:1rem}}
 .button.button--quiet,.button.button--quiet:hover{background:#EBC7B5;border-color:#EBC7B5;color:#852709}
 .program-page .program-top,.program-page .program-intro,.program-page .program-question{width:min(100% - 6rem,75rem);margin-inline:auto}
-.program-top{padding-top:clamp(3.75rem,6vw,6rem)}.program-top h1{max-width:none}
-.program-tabs{display:flex;gap:1rem;border-bottom:1px solid var(--color-border-strong);margin-bottom:2.5rem}
-.program-tab{font-family:var(--font-body);font-weight:750;color:var(--color-text);background:transparent;border:none;border-bottom:3px solid transparent;padding:1rem 1.3rem;cursor:pointer;text-align:center}
-.program-tab[aria-selected=true]{color:var(--color-primary);border-bottom-color:var(--color-primary)}
+.program-top{padding-top:clamp(2.5rem,4vw,4rem)}
+.program-tabs{display:flex;gap:1rem;margin-bottom:2.5rem}
+.program-tab{display:inline-flex;min-height:3.5rem;align-items:center;justify-content:center;font-family:var(--font-body);font-weight:750;line-height:1.2;color:#852709;background:#EBC7B5;border:1px solid #EBC7B5;border-radius:var(--radius-small);padding:.9rem 1.4rem;cursor:pointer;text-align:center;transition:transform 160ms ease,box-shadow 160ms ease}
+.program-tab[aria-selected=true]{color:var(--color-white);background:var(--color-primary);border-color:var(--color-primary)}.program-tab:focus-visible{outline:3px solid var(--color-primary);outline-offset:4px}
 .program-intro{max-width:75rem;font-size:var(--font-size-body-large);line-height:1.75;padding-bottom:3rem}
 .program-question{font-size:var(--font-size-heading)}
 .program-page .audience,.program-page .care-team,.program-page .delivery{margin-bottom:clamp(3.5rem,7vw,6rem)}
@@ -81,10 +81,10 @@ alt="" /></noscript>
         />
       </a>
       <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">+</span></button>
-      <nav class="site-nav" id="navigation" aria-label="Page navigation"><a class="site-nav__link" href="./">Home</a><a class="site-nav__link" href="programs.html" aria-current="page">Our Programs</a><a class="site-nav__link" href="experts.html">Our Experts</a><a class="site-nav__link" href="clinicians.html">For Clinicians</a><a class="site-nav__link" href="blog.html">Blogs</a><a class="site-nav__link" href="team.html">Our Team</a><a class="site-nav__link" href="contact.html">Contact Us</a></nav>
+      <nav class="site-nav" id="navigation" aria-label="Page navigation"><a class="site-nav__link" href="./">Home</a><a class="site-nav__link" href="programs.html" aria-current="page">Our Programs</a><a class="site-nav__link" href="experts.html">Our Experts</a><a class="site-nav__link" href="blog.html">Blogs</a><a class="site-nav__link" href="team.html">Our Team</a><a class="site-nav__link" href="clinicians.html">For Clinicians</a><a class="site-nav__link" href="contact.html">Contact Us</a></nav>
     </header>
 
-    <main id="main-content" class="program-page"><section class="program-top"><h1>Our Programs</h1><div class="program-tabs" role="tablist" aria-label="Our Programs"><button type="button" class="program-tab" id="tab-clinical" role="tab" aria-selected="true" aria-controls="panel-clinical">Clinical + Lifestyle Program</button><button type="button" class="program-tab" id="tab-lifestyle" role="tab" aria-selected="false" aria-controls="panel-lifestyle" tabindex="-1">Lifestyle Program</button></div></section><div id="panel-clinical" role="tabpanel" aria-labelledby="tab-clinical"><p class="program-intro">Our Clinical + Lifestyle Program brings every part of PMOS care into one connected journey. It starts with a doctor consultation and continues with regular follow-ups, so nothing falls through the gaps. Doctors, health coaches and a care manager work together on one plan built around you.</p><section class="audience" aria-labelledby="audience-title">
+    <main id="main-content" class="program-page"><section class="program-top"><h1 class="sr-only">Our Programs</h1><div class="program-tabs" role="tablist" aria-label="Our Programs"><button type="button" class="program-tab" id="tab-clinical" role="tab" aria-selected="true" aria-controls="panel-clinical">Clinical + Lifestyle Program</button><button type="button" class="program-tab" id="tab-lifestyle" role="tab" aria-selected="false" aria-controls="panel-lifestyle" tabindex="-1">Lifestyle Program</button></div></section><div id="panel-clinical" role="tabpanel" aria-labelledby="tab-clinical"><p class="program-intro">Our Clinical + Lifestyle Program brings every part of PMOS care into one connected journey. It starts with a doctor consultation and continues with regular follow-ups, so nothing falls through the gaps. Doctors, health coaches and a care manager work together on one plan built around you.</p><section class="audience" aria-labelledby="audience-title">
         <h2 id="audience-title">Who we cater to</h2>
         <ul class="card-grid card-grid--three">
           <li class="info-card">
