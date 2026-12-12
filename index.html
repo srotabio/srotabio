@@ -60,7 +60,9 @@ fbq('track', 'PageView');
 .card-grid--two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .closing-cta h2{font-size:var(--font-size-heading)}
 @media(max-width:760px){.program-page .program-top,.program-page .program-intro,.program-page .program-question{width:calc(100% - 2.5rem)}.program-tab{flex:1;padding:.8rem .3rem;font-size:.9rem}.card-grid--two{grid-template-columns:1fr}}
-</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "SrotaBio", "legalName": "SrotaFlow Bio Private Limited", "url": "https://srotabio.com/"}</script>
+</style>
+  <link rel="stylesheet" href="homepage-layout.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "SrotaBio", "legalName": "SrotaFlow Bio Private Limited", "url": "https://srotabio.com/"}</script>
 </head>
   <body>
 <!-- Meta Pixel noscript fallback -->
@@ -81,14 +83,14 @@ alt="" /></noscript>
         />
       </a>
       <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">+</span></button>
-      <nav class="site-nav" id="navigation" aria-label="Page navigation"><a class="site-nav__link" href="./" aria-current="page">Home</a><a class="site-nav__link" href="programs.html">Our Programs</a><a class="site-nav__link" href="experts.html">Our Experts</a><a class="site-nav__link" href="clinicians.html">For Clinicians</a><a class="site-nav__link" href="blog.html">Blogs</a><a class="site-nav__link" href="team.html">Our Team</a><a class="site-nav__link" href="contact.html">Contact Us</a></nav>
+      <nav class="site-nav" id="navigation" aria-label="Page navigation"><a class="site-nav__link" href="./" aria-current="page">Home</a><a class="site-nav__link" href="programs.html">Our Programs</a><a class="site-nav__link" href="experts.html">Our Experts</a><a class="site-nav__link" href="clinicians.html">For Clinicians</a><a class="site-nav__link" href="blog.html">Blogs</a><a class="site-nav__link" href="team.html">Our Team</a><a class="site-nav__link" href="contact.html">Contact Us</a><span class="menu-booking" data-book-call hidden><a class="button" href="#" target="_blank" rel="noopener">Book a Free Introductory Call</a></span></nav>
     </header>
 
     <main id="main-content">
       <section class="hero" id="top">
         <div class="hero__copy">
           <!--<p class="eyebrow">Clinician-led care.</p>-->
-          <h1>PMOS Care that meets you where you are</h1>
+          <h1><strong>PMOS Care</strong> that meets you where you are</h1>
           <p class="hero__summary">
             A <b>doctor-led</b> online program to help you manage your
             <b>Polyendocrine Metabolic Ovarian Syndrome (PMOS)</b>, formerly PCOS— with medical 
@@ -103,6 +105,10 @@ alt="" /></noscript>
           </div>
           <p class="hero__call-note">30 minutes with SrotaBio founder Abhirath Batra to discuss your experience and explore our programme.</p>
         </div>
+        <div class="hero-art" aria-hidden="true">
+          <span class="portrait-left"><img src="assets/home/hero-left.png" alt=""></span>
+          <span class="portrait-right"><img src="assets/home/hero-right.png" alt=""></span>
+        </div>
       </section>
 
       <section class="voices" aria-labelledby="voices-title">
@@ -114,6 +120,10 @@ alt="" /></noscript>
           <li class="voice">Diagnosed with PMOS at 19. Still figuring it out at 32.</li>
           <li class="voice">Keto? Low-carb? Fasting? What’s right for my insulin resistance?</li>
         </ul>
+        <div class="conversation-art" aria-hidden="true">
+          <img src="assets/home/conversation-shadow.png" class="conversation-shadow" alt="">
+          <img src="assets/home/conversation.png" class="conversation-people" alt="">
+        </div>
       </section>
 
       <section class="approach" aria-labelledby="approach-title">
@@ -122,6 +132,7 @@ alt="" /></noscript>
         <div class="hero__actions"><a class="button button--quiet" href="programs.html">See Our Programs</a></div>
       </section>
 
+      <img class="closing-team" src="assets/home/care-team.png" width="1344" height="798" alt="">
       <section id="how-we-deliver-care" class="delivery closing-cta" aria-labelledby="closing-title"><h2 id="closing-title">Sound like we can help you?</h2><div class="delivery__actions"><span data-book-call hidden><a class="button" href="#" target="_blank" rel="noopener">Book a Free Introductory Call <span aria-hidden="true">↗</span></a></span><a class="button button--quiet" data-contact-email href="mailto:contact@srotabio.com">Drop an Email</a></div></section>
     </main>
 
