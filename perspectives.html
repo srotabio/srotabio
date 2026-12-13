@@ -37,12 +37,8 @@ fbq('init', '1576535515534264');
 fbq('track', 'PageView');
 </script>
 <!-- End Meta Pixel Code -->
-<style>/* New nav labels fit the existing desktop header; use the existing mobile menu below this size. */
-.site-header nav a{white-space:nowrap}
-@media (min-width:901px) and (max-width:1050px){.site-header .site-nav,.site-header nav{gap:1rem}}
-@media (max-width:900px){.site-header{flex-wrap:wrap;gap:0;min-height:82px}.site-header .menu-toggle{display:flex;align-items:center;gap:1rem;padding:.5rem .8rem;border:1px solid rgba(51,46,45,.16);border-radius:4px;background:transparent;color:#332E2D;font-size:.85rem;font-weight:700;cursor:pointer}.site-header .site-nav,.site-header nav{display:none;flex-basis:100%;flex-direction:column;gap:0;align-items:stretch;padding:1rem 0 1.5rem}.site-header .site-nav.is-open,.site-header nav.is-open{display:flex}.site-header nav a{padding:.8rem 0;font-size:1rem}}
-.button.button--quiet,.button.button--quiet:hover{background:#EBC7B5;border-color:#EBC7B5;color:#852709}
-</style></head>
+<link rel="stylesheet" href="design.css">
+</head>
 <body>
 <!-- Meta Pixel noscript fallback -->
 <noscript><img height="1" width="1" style="display:none"
@@ -50,10 +46,12 @@ src="https://www.facebook.com/tr?id=1576535515534264&amp;ev=PageView&amp;noscrip
 alt="" /></noscript>
 <!-- End Meta Pixel noscript fallback -->
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header wrap"><a class="brand" href="./" aria-label="SrotaBio home"><img src="assets/identity/srotabio-wordmark-light.png?v=20261113-2" width="728" height="146" alt="SrotaBio"></a>
-<button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">+</span>
-</button>
-<nav id="navigation" aria-label="Main navigation"><a href="./">Home</a><a href="programs.html">Our Programs</a><a href="experts.html">Our Experts</a><a href="clinicians.html">For Clinicians</a><a href="blog.html">Blogs</a><a href="team.html">Our Team</a><a href="contact.html">Contact Us</a></nav>
+<header class="redesign-header">
+  <div class="design-wrap redesign-header__inner">
+    <a class="redesign-brand" href="./"><img src="assets/redesign/wordmark.svg" width="179" height="33" alt="SrotaBio home"></a>
+    <button class="menu-toggle redesign-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><span aria-hidden="true">+</span></button>
+    <nav id="navigation" class="redesign-nav" aria-label="Main navigation"><a href="./">Home</a><a href="programs.html">Our Programs</a><a href="experts.html">Our Experts</a><a href="blog.html">Blogs</a><a href="team.html">Our Team</a><a href="contact.html">Contact Us</a><div class="redesign-nav__booking" data-book-call hidden><a class="design-button design-button--cream" href="#" target="_blank" rel="noopener">Book a Free Introductory Call</a></div></nav>
+  </div>
 </header>
 <main id="main">
 <section class="page-intro wrap">
@@ -102,10 +100,14 @@ alt="" /></noscript>
 </form>
 </section>
 </main>
-<footer class="site-footer">
+<footer class="site-footer redesign-footer">
 <div class="wrap">
 <div class="footer-top"><a class="brand" href="./"><img src="assets/identity/srotabio-wordmark-dark.png?v=20261113-2" width="728" height="146" alt="SrotaBio"></a>
+<div class="footer-contact">
 <p>Care that meets you where you are.</p>
+<p><a href="mailto:contact@srotabio.com">contact@srotabio.com</a></p>
+<p>Registered address: Vindhya C4, IIIT-H Campus, Survey No. 25, Gachibowli, Serilingampally, Rangareddy, Telangana 500032, India.</p>
+</div>
 </div>
 <div class="footer-bottom"><span>© <span id="year">2026</span> SrotaBio <span class="footer-legal">by SrotaFlow Bio Private Limited.</span></span>
 <div><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="https://www.linkedin.com/company/srotabio/">LinkedIn ↗</a>
