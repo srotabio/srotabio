@@ -44,25 +44,11 @@ fbq('init', '1576535515534264');
 fbq('track', 'PageView');
 </script>
 <!-- End Meta Pixel Code -->
-<style>/* New nav labels fit the existing desktop header; use the existing mobile menu below this size. */
-.site-header nav a{white-space:nowrap}
-@media (min-width:901px) and (max-width:1050px){.site-header .site-nav,.site-header nav{gap:1rem}}
-@media (max-width:900px){.site-header{flex-wrap:wrap;gap:0;min-height:82px}.site-header .menu-toggle{display:flex;align-items:center;gap:1rem;padding:.5rem .8rem;border:1px solid rgba(51,46,45,.16);border-radius:4px;background:transparent;color:#332E2D;font-size:.85rem;font-weight:700;cursor:pointer}.site-header .site-nav,.site-header nav{display:none;flex-basis:100%;flex-direction:column;gap:0;align-items:stretch;padding:1rem 0 1.5rem}.site-header .site-nav.is-open,.site-header nav.is-open{display:flex}.site-header nav a{padding:.8rem 0;font-size:1rem}}
-.button.button--quiet,.button.button--quiet:hover{background:#EBC7B5;border-color:#EBC7B5;color:#852709}
-.program-page .program-top,.program-page .program-intro,.program-page .program-question{width:min(100% - 6rem,75rem);margin-inline:auto}
-.program-top{padding-top:clamp(3.75rem,6vw,6rem)}.program-top h1{max-width:none}
-.program-tabs{display:flex;gap:1rem;border-bottom:1px solid var(--color-border-strong);margin-bottom:2.5rem}
-.program-tab{font-family:var(--font-body);font-weight:750;color:var(--color-text);background:transparent;border:none;border-bottom:3px solid transparent;padding:1rem 1.3rem;cursor:pointer;text-align:center}
-.program-tab[aria-selected=true]{color:var(--color-primary);border-bottom-color:var(--color-primary)}
-.program-intro{max-width:75rem;font-size:var(--font-size-body-large);line-height:1.75;padding-bottom:3rem}
-.program-question{font-size:var(--font-size-heading)}
-.program-page .audience,.program-page .care-team,.program-page .delivery{margin-bottom:clamp(3.5rem,7vw,6rem)}
-.card-grid--two{grid-template-columns:repeat(2,minmax(0,1fr))}
-.closing-cta h2{font-size:var(--font-size-heading)}
-@media(max-width:760px){.program-page .program-top,.program-page .program-intro,.program-page .program-question{width:calc(100% - 2.5rem)}.program-tab{flex:1;padding:.8rem .3rem;font-size:.9rem}.card-grid--two{grid-template-columns:1fr}}
-</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "SrotaBio", "legalName": "SrotaFlow Bio Private Limited", "url": "https://srotabio.com/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "SrotaBio", "legalName": "SrotaFlow Bio Private Limited", "url": "https://srotabio.com/"}</script>
+<link rel="stylesheet" href="design.css">
+<link rel="stylesheet" href="homepage-layout.css">
 </head>
-  <body>
+  <body class="design-page">
 <!-- Meta Pixel noscript fallback -->
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1576535515534264&amp;ev=PageView&amp;noscript=1"
@@ -70,65 +56,113 @@ alt="" /></noscript>
 <!-- End Meta Pixel noscript fallback -->
     <a class="skip-link" href="#main-content">Skip to content</a>
 
-    <header class="site-header" aria-label="Primary navigation">
-      <a class="brand" href="./" aria-label="SrotaBio home" aria-current="page">
-        <img
-          class="brand__wordmark"
-          src="./assets/identity/srotabio-wordmark-light.png?v=20261113-2"
-          alt="SrotaBio"
-          width="728"
-          height="146"
-        />
-      </a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">+</span></button>
-      <nav class="site-nav" id="navigation" aria-label="Page navigation"><a class="site-nav__link" href="./" aria-current="page">Home</a><a class="site-nav__link" href="programs.html">Our Programs</a><a class="site-nav__link" href="experts.html">Our Experts</a><a class="site-nav__link" href="blog.html">Blogs</a><a class="site-nav__link" href="team.html">Our Team</a><a class="site-nav__link" href="contact.html">Contact Us</a></nav>
-    </header>
+    <header class="redesign-header">
+  <div class="design-wrap redesign-header__inner">
+    <a class="redesign-brand" href="./"><img src="assets/redesign/wordmark.svg" width="179" height="33" alt="SrotaBio home"></a>
+    <button class="menu-toggle redesign-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><span aria-hidden="true">+</span></button>
+    <nav id="navigation" class="redesign-nav" aria-label="Main navigation"><a href="./" aria-current="page">Home</a><a href="programs.html">Our Programs</a><a href="experts.html">Our Experts</a><a href="blog.html">Blogs</a><a href="team.html">Our Team</a><a href="contact.html">Contact Us</a><div class="redesign-nav__booking" data-book-call hidden><a class="design-button design-button--cream" href="#" target="_blank" rel="noopener">Book a Free Introductory Call</a></div></nav>
+  </div>
+</header>
 
-    <main id="main-content">
-      <section class="hero" id="top">
-        <div class="hero__copy">
-          <!--<p class="eyebrow">Clinician-led care.</p>-->
-          <h1>PMOS Care that meets you where you are</h1>
-          <p class="hero__summary">
-            A <b>doctor-led</b> online program to help you manage your
-            <b>Polyendocrine Metabolic Ovarian Syndrome (PMOS)</b>, formerly PCOS— with medical 
+    <main id="main-content" class="design-main home-redesign">
+  <section class="design-wrap home-intro" id="top" aria-labelledby="home-heading">
+    <div class="home-intro__copy">
+      <!--<p class="eyebrow">Clinician-led care.</p>-->
+      <h1 id="home-heading">PMOS Care <span>that meets you where you are</span></h1>
+      <p class="home-intro__summary">
+            A doctor-led online program to help you manage your
+            Polyendocrine Metabolic Ovarian Syndrome (PMOS), formerly PCOS— with medical
              care, exercise and nutrition coaching and lifestyle support, all in
             one connected experience.
           </p>
-          <div class="hero__actions">
-            <span data-book-call hidden>
-              <a class="button" href="#" target="_blank" rel="noopener">Book a Free Introductory Call <span aria-hidden="true">↗</span></a>
-            </span>
-            <a class="button button--quiet" href="programs.html#how-we-deliver-care">How we deliver care</a>
-          </div>
-          <p class="hero__call-note">30 minutes with SrotaBio founder Abhirath Batra to discuss your experience and explore our programme.</p>
+      <div class="design-actions">
+        <div data-book-call hidden><a class="design-button" href="#" target="_blank" rel="noopener">Book a Free Introductory Call</a></div>
+        <a class="design-button design-button--outline" href="programs.html#how-we-deliver-care">How we deliver care</a>
+      </div>
+      <p class="home-intro__note">30 minutes with SrotaBio founder Abhirath Batra to discuss your experience and explore our programme.</p>
+    </div>
+    <div class="home-arch" aria-hidden="true">
+      <picture><source media="(max-width: 680px)" srcset="assets/redesign/home-arch-mobile.png"><img class="home-arch__pattern" src="assets/redesign/home-arch-pattern.png" width="1024" height="683" alt=""></picture>
+      <div class="home-arch__teal"><img src="assets/redesign/home-arch-teal.png" width="1376" height="768" alt=""></div>
+      <div class="home-arch__gold"><img src="assets/redesign/home-arch-gold.png" width="465" height="464" alt=""></div>
+    </div>
+  </section>
+
+  <div class="design-wrap home-story">
+    <img class="home-story__thread" src="assets/redesign/home-thread.svg" alt="" aria-hidden="true">
+    <section class="home-voices" aria-labelledby="voices-title">
+      <h2 class="sr-only" id="voices-title">What women with PMOS tell us</h2>
+      <blockquote class="home-quote home-quote--diagnosis">Diagnosed with PMOS at 19. Still figuring it out at 32.</blockquote>
+      <blockquote class="home-quote home-quote--diets">Keto? Low-carb? Fasting? What’s right for my insulin resistance?</blockquote>
+      <blockquote class="home-quote home-quote--doctors">I went to 6 doctors and got 6 different answers.</blockquote>
+      <blockquote class="home-quote home-quote--weight">“Just lose weight.” That’s the whole plan?</blockquote>
+      <div class="home-voices__scene">
+        <img src="assets/redesign/home-seated-pair.webp" width="960" height="1101" alt="" loading="lazy">
+        <blockquote>Does this sound like you?</blockquote>
+      </div>
+    </section>
+
+    <section class="home-reassurance" aria-label="Understanding PMOS">
+      <div class="home-reassurance__figure">
+        <div class="home-reassurance__art"><img src="assets/redesign/home-floral-woman.webp" width="896" height="1195" alt="" loading="lazy"></div>
+        <p>What women with PMOS tell us</p>
+      </div>
+      <div class="home-reassurance__copy">
+        <p>PMOS stands for polyendocrine metabolic ovarian syndrome. Each word describes part of the condition, bringing its hormonal, metabolic and ovarian features together in one name.</p>
+      </div>
+      <div class="home-acronym" aria-label="What PMOS stands for">
+        <details name="pmos" open><summary><span aria-hidden="true">P</span>Polyendocrine</summary><p>Polyendocrine means multiple interacting hormonal changes.</p></details>
+        <details name="pmos"><summary><span aria-hidden="true">M</span>Metabolic</summary><p>Metabolic describes how the body uses and stores energy.</p></details>
+        <details name="pmos"><summary><span aria-hidden="true">O</span>Ovarian</summary><p>Ovarian includes ovarian function and ovulation.</p></details>
+        <details name="pmos"><summary><span aria-hidden="true">S</span>Syndrome</summary><p>Syndrome means related signs and symptoms that vary.</p></details>
+      </div>
+    </section>
+
+    <section class="home-care" id="how-we-deliver-care" aria-labelledby="approach-title">
+      <img class="home-care__mark" src="assets/redesign/home-care-mark.svg" width="95" height="96" alt="">
+      <!-- <p class="approach__question">So, what are we going to do about it?</p>-->
+      <h2 id="approach-title">We have built the PMOS care<br> we wish existed.</h2>
+      <div class="home-care__features">
+        <article><img src="assets/redesign/home-coordinated-care.svg" width="72" height="72" alt="" loading="lazy"><h3>Your doctor consultation</h3></article>
+        <article><div class="home-manager-icon" aria-hidden="true"><img src="assets/redesign/home-manager-hand.svg" width="49" height="16" alt=""></div><h3>Your doctor and health coach create your care plan</h3></article>
+        <article><img src="assets/redesign/home-accountability.svg" width="72" height="72" alt="" loading="lazy"><h3>We help you build the habits and track your progress</h3></article>
+      </div>
+    </section>
+  </div>
+
+  <div class="program-link"><a class="design-button design-button--outline" href="programs.html">See Our Programs</a></div>
+  <section class="design-wrap home-team" aria-labelledby="care-team-title">
+    <h2 id="care-team-title">Your care team will consist of</h2>
+    <div class="home-team__grid">
+      <article><div class="role-portrait role-portrait--doctor" aria-hidden="true"></div><h3>Gynaecologist</h3><p>Your PMOS doctor</p></article>
+      <article><div class="role-portrait role-portrait--coach" aria-hidden="true"></div><h3>Health coach</h3><p>Nutrition and exercise</p></article>
+      <article><div class="role-portrait role-portrait--manager" aria-hidden="true"></div><h3>Care manager</h3><p>With you throughout</p></article>
+      <article><div class="role-portrait role-portrait--other" aria-hidden="true"></div><h3>Any other expert</h3><p>That you might need</p></article>
+    </div>
+  </section>
+
+  <section class="design-wrap">
+    <div class="design-cta design-cta--home">
+      <img class="design-cta__figure" src="assets/redesign/home-three-women.webp" width="1344" height="798" alt="" loading="lazy">
+      <div class="design-cta__copy">
+        <h2>Sound like we can help you?</h2>
+        <div class="design-actions">
+          <a class="design-button design-button--reverse" data-contact-email href="mailto:contact@srotabio.com">Drop an Email</a>
+          <div data-book-call hidden><a class="design-button design-button--cream" href="#" target="_blank" rel="noopener">Book a Free Introductory Call</a></div>
         </div>
-      </section>
+      </div>
+    </div>
+  </section>
+</main>
 
-      <section class="voices" aria-labelledby="voices-title">
-        <p class="eyebrow">Does this sound like you?</p>
-        <h2 class="sr-only" id="voices-title">What women with PMOS tell us</h2>
-        <ul class="voices__list">
-          <li class="voice">I went to 6 doctors and got 6 different answers.</li>
-          <li class="voice">“Just lose weight.” That’s the whole plan?</li>
-          <li class="voice">Diagnosed with PMOS at 19. Still figuring it out at 32.</li>
-          <li class="voice">Keto? Low-carb? Fasting? What’s right for my insulin resistance?</li>
-        </ul>
-      </section>
-
-      <section class="approach" aria-labelledby="approach-title">
-       <!-- <p class="approach__question">So, what are we going to do about it?</p>-->
-        <h2 id="approach-title">We have built the PMOS care <span>we wish existed.</span></h2>
-        <div class="hero__actions"><a class="button button--quiet" href="programs.html">See Our Programs</a></div>
-      </section>
-
-      <section id="how-we-deliver-care" class="delivery closing-cta" aria-labelledby="closing-title"><h2 id="closing-title">Sound like we can help you?</h2><div class="delivery__actions"><span data-book-call hidden><a class="button" href="#" target="_blank" rel="noopener">Book a Free Introductory Call <span aria-hidden="true">↗</span></a></span><a class="button button--quiet" data-contact-email href="mailto:contact@srotabio.com">Drop an Email</a></div></section>
-    </main>
-
-    <footer class="site-footer">
+    <footer class="site-footer redesign-footer">
 <div class="wrap">
 <div class="footer-top"><a class="brand" href="./"><img src="assets/identity/srotabio-wordmark-dark.png?v=20261113-2" width="728" height="146" alt="SrotaBio"></a>
+<div class="footer-contact">
 <p>Care that meets you where you are.</p>
+<p><a href="mailto:contact@srotabio.com">contact@srotabio.com</a></p>
+<p>Registered address: Vindhya C4, IIIT-H Campus, Survey No. 25, Gachibowli, Serilingampally, Rangareddy, Telangana 500032, India.</p>
+</div>
 </div>
 <div class="footer-bottom"><span>© <span id="year">2026</span> SrotaBio <span class="footer-legal">by SrotaFlow Bio Private Limited.</span></span>
 <div><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="https://www.linkedin.com/company/srotabio/">LinkedIn ↗</a>
@@ -136,5 +170,12 @@ alt="" /></noscript>
 </div>
 </div>
 </footer>
+  <script>
+      for (const card of document.querySelectorAll('.home-acronym details')) {
+        card.addEventListener('pointerenter', event => {
+          if (event.pointerType === 'mouse') card.open = true;
+        });
+      }
+    </script>
   </body>
 </html>
