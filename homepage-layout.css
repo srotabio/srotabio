@@ -566,3 +566,31 @@
   .design-cta--home { min-height: 297px; }
   .design-cta--home .design-cta__figure { width: 86%; }
 }
+
+/* The longer reassurance message shares the row with the existing illustration. */
+.home-reassurance__figure {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(12px, 3vw, 45px);
+  width: 100%;
+  max-width: 900px;
+  margin-inline: auto;
+}
+.home-reassurance__art { width: min(100%, 318px); justify-self: center; }
+.home-reassurance__figure p {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  max-width: 490px;
+  min-height: 0;
+  padding: 22px 24px 85px;
+  font-size: clamp(1rem, 1.65vw, 1.5rem);
+  line-height: 1.4;
+}
+.home-care .program-link { margin-top: clamp(20px, 3vw, 36px); }
+@media (max-width: 680px) {
+  .home-reassurance__figure { grid-template-columns: minmax(0, .7fr) minmax(0, 1fr); gap: 8px; }
+  .home-reassurance__figure p { padding: 12px 10px 82px; font-size: 1rem; }
+}
