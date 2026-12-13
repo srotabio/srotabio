@@ -21,6 +21,7 @@
   --design-ink: #332e2d;
   --design-paper: #fff;
   --design-gutter: clamp(24px, 6.35vw, 96px);
+  --design-header-height: clamp(84px, 8.5vw, 128px);
   --design-heading: "Comfortaa", sans-serif;
   --design-body: "Nunito", sans-serif;
 }
@@ -30,8 +31,9 @@
   margin-inline: auto;
 }
 .redesign-header {
-  position: relative;
+  position: sticky;
   z-index: 4;
+  top: 0;
   background: var(--design-paper);
   color: var(--design-ink);
   font: 400 1rem/1.35 var(--design-body);
@@ -40,7 +42,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: clamp(84px, 8.5vw, 128px);
+  min-height: var(--design-header-height);
   gap: 24px;
 }
 .redesign-brand { display: block; flex: none; }
@@ -62,6 +64,7 @@
 .redesign-nav > a[aria-current] { font-weight: 800; }
 .redesign-header .redesign-toggle,
 .redesign-nav__booking { display: none; }
+#how-we-deliver-care { scroll-margin-top: calc(var(--design-header-height) + 12px); }
 
 .site-footer.redesign-footer {
   position: relative;
@@ -79,9 +82,9 @@
 .site-footer.redesign-footer::before {
   position: absolute;
   z-index: -1;
-  inset: auto var(--design-gutter) 0;
+  inset: 0 var(--design-gutter) clamp(18px, 1.6vw, 24px);
   width: auto;
-  height: 65%;
+  height: auto;
   transform: none;
   background:
     url("assets/redesign/footer-watermark-left.svg") left bottom / 62% auto no-repeat,
@@ -114,7 +117,7 @@
 .design-button:disabled { cursor: wait; opacity: .65; }
 
 @media (max-width: 900px) {
-  .redesign-header__inner { min-height: 56px; }
+  :root { --design-header-height: 56px; }
   .redesign-brand img { width: 88px; }
   .redesign-header .redesign-toggle {
     position: relative;
