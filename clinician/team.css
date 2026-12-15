@@ -1,0 +1,16 @@
+/* Reuse the main site team profiles within the clinician landing-page style. */
+.clinician-team { min-height: 100vh; display: flex; flex-direction: column; }
+.clinician-team main { flex: 1; }
+.clinician-team h1 { color: #ae340e; margin-bottom: 32px; font-size: clamp(30px, 3.2vw, 42px); }
+.clinician-team .team-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.clinician-team .member { min-width: 0; border: 0; padding: 0; }
+.clinician-team .portrait { display: block; width: 100%; height: auto; aspect-ratio: 1.1; object-fit: cover; object-position: center 32%; border-radius: 6px; }
+.clinician-team .person-copy { padding: 14px 0; }
+.clinician-team .person-copy h3 { font: 700 1.35rem/1.25 Nunito, sans-serif; color: #ae340e; letter-spacing: normal; }
+.clinician-team .eyebrow { margin: 0 0 8px; font-size: .8rem; font-weight: 750; text-transform: uppercase; letter-spacing: .1em; color: #25584b; }
+.clinician-team .social-links { display: flex; gap: .65rem; margin-top: 1.25rem; }
+.clinician-team .social-link { width: 2.5rem; height: 2.5rem; display: grid; place-items: center; border: 1px solid #332e2d40; border-radius: 50%; color: #25584b; }
+.clinician-team .social-link svg { width: 1rem; height: 1rem; fill: currentColor; }
+.clinician-team .social-link:hover { background: #ae340e; color: white; border-color: #ae340e; }
+@media (max-width: 920px) { .clinician-team .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 460px) { .clinician-team .team-grid { grid-template-columns: minmax(0, 1fr); gap: 30px; } }
