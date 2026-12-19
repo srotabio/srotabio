@@ -9,8 +9,8 @@ window.SROTA_SITE_CONFIG = {
     },
   },
   waitlistEndpoint: "https://api.srotabio.com/api/waitlist",
-  // Calendar booking page opened by the Contact page "Book a call" button.
-  calendarUrl: "https://calendar.google.com/calendar/appointments/schedules/AcZssZ27-MP2yBSu-PCL_YuVqykr51sVgR6r61suJDb6HFLbv-5s0H1-4LhygOWoEH6NFFPOMXfxFp_p",
+  // Short booking link used by the site's introductory call buttons.
+  calendarUrl: "/book",
   // Google Form that receives Contact page submissions:
   // the form's ".../formResponse" URL and the entry IDs for each question.
   contactForm: {
