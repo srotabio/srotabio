@@ -287,3 +287,24 @@ main .blog-card-image { background: #fff; }
   .site-footer.redesign-footer .brand img { width: min(220px, 66vw); }
   .site-footer.redesign-footer .footer-bottom { flex-direction: column-reverse; text-align: center; }
 }
+
+.section-heading :is(h1#care-team-title, h1#people-title) {
+  margin: 0;
+  font-size: clamp(2rem, 3.35vw, 3.25rem);
+}
+#expert-panel h1 + p { margin: 1rem 0 0; }
+
+.program-inclusions {
+  width: min(100% - 6rem, 75rem);
+  margin: 0 auto clamp(3.5rem, 7vw, 6rem);
+  padding: clamp(20px, 3vw, 42px);
+  background: var(--design-cream);
+  border-radius: 8px;
+}
+.program-inclusions ul { margin: 1.25rem 0 0; padding-left: 1.25em; list-style: disc; }
+.program-inclusions li { padding-left: .3em; line-height: 1.5; }
+.program-inclusions li + li { margin-top: .65em; }
+.program-inclusions li::marker { color: var(--design-rust); }
+@media (max-width: 760px) {
+  .program-inclusions { width: calc(100% - 2.5rem); }
+}
