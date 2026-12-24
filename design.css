@@ -318,3 +318,10 @@ main .blog-card-image { background: #fff; }
 @media (max-width: 760px) {
   .program-inclusions { width: calc(100% - 2.5rem); }
 }
+
+.blog-posts > h1 {
+  grid-column: 1 / -1;
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 3.35vw, 3.25rem);
+  line-height: 1.22;
+}
