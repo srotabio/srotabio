@@ -301,10 +301,20 @@ main .blog-card-image { background: #fff; }
   background: var(--design-cream);
   border-radius: 8px;
 }
-.program-inclusions ul { margin: 1.25rem 0 0; padding-left: 1.25em; list-style: disc; }
-.program-inclusions li { padding-left: .3em; line-height: 1.5; }
+.program-inclusions ul { margin: 1.25rem 0 0; padding: 0; list-style: none; }
+.program-inclusions li { display: flex; gap: .75em; line-height: 1.5; }
 .program-inclusions li + li { margin-top: .65em; }
-.program-inclusions li::marker { color: var(--design-rust); }
+.program-inclusions li svg {
+  flex: none;
+  width: 1.25em;
+  height: 1.25em;
+  margin-top: .125em;
+  fill: none;
+  stroke: var(--design-rust);
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
 @media (max-width: 760px) {
   .program-inclusions { width: calc(100% - 2.5rem); }
 }
