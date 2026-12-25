@@ -65,15 +65,30 @@ form?.addEventListener('submit', async event => {
     button.innerHTML = original;
   }
 });
-const calendarUrl = config.calendarUrl?.trim();
-if (calendarUrl) {
-  document.querySelectorAll('[data-book-call]').forEach(block => {
-    const link = block.querySelector('a');
-    link.href = calendarUrl;
-    link.addEventListener('click', () => trackContactAction('booking_click'));
-    block.hidden = false;
-  });
+// A link activation cannot confirm a booking on the external calendar.
+function trackCalendarOpen(event) {
+  if (event.defaultPrevented) return;
+  const expectedButton = event.type === 'auxclick' ? 1 : 0;
+  if (event.button !== expectedButton) return;
+  try {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({event: 'open_intro_calendar'});
+  } catch {
+    // A blocked or broken tag manager must leave the link and Meta independent.
+  }
+  trackContactAction('booking_click');
 }
+const calendarUrl = config.calendarUrl?.trim();
+document.querySelectorAll('[data-book-call] a, a[data-calendar-fallback]').forEach(link => {
+  const block = link.closest('[data-book-call]');
+  if (block) {
+    if (!calendarUrl) return;
+    link.href = calendarUrl;
+    block.hidden = false;
+  }
+  link.addEventListener('click', trackCalendarOpen);
+  link.addEventListener('auxclick', trackCalendarOpen);
+});
 const contactForm = document.querySelector('#contact-form');
 contactForm?.addEventListener('submit', async event => {
   event.preventDefault();
