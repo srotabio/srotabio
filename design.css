@@ -287,3 +287,41 @@ main .blog-card-image { background: #fff; }
   .site-footer.redesign-footer .brand img { width: min(220px, 66vw); }
   .site-footer.redesign-footer .footer-bottom { flex-direction: column-reverse; text-align: center; }
 }
+
+.section-heading :is(h1#care-team-title, h1#people-title) {
+  margin: 0;
+  font-size: clamp(2rem, 3.35vw, 3.25rem);
+}
+#expert-panel h1 + p { margin: 1rem 0 0; }
+
+.program-inclusions {
+  width: min(100% - 6rem, 75rem);
+  margin: 0 auto clamp(3.5rem, 7vw, 6rem);
+  padding: clamp(20px, 3vw, 42px);
+  background: var(--design-cream);
+  border-radius: 8px;
+}
+.program-inclusions ul { margin: 1.25rem 0 0; padding: 0; list-style: none; }
+.program-inclusions li { display: flex; gap: .75em; line-height: 1.5; }
+.program-inclusions li + li { margin-top: .65em; }
+.program-inclusions li svg {
+  flex: none;
+  width: 1.25em;
+  height: 1.25em;
+  margin-top: .125em;
+  fill: none;
+  stroke: var(--design-rust);
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+@media (max-width: 760px) {
+  .program-inclusions { width: calc(100% - 2.5rem); }
+}
+
+.blog-posts > h1 {
+  grid-column: 1 / -1;
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 3.35vw, 3.25rem);
+  line-height: 1.22;
+}
